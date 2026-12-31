@@ -1,0 +1,16 @@
+# CR-CFG1 baseline: MCP auto, marker server disabled, inheritance on.
+language: en-US
+inheritance: true
+knowledge_base:
+  mcp:
+    usage: auto
+    disabled_servers:
+      - cr-cfg1-marker
+
+
+
+
+
+
+
+
